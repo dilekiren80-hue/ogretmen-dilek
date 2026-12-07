@@ -1,0 +1,19 @@
+{
+  "name": "Öğretmen Dilek — Okul Öncesi Eğitim Platformu",
+  "short_name": "Öğretmen Dilek",
+  "description": "Küçük Adımlar, Büyük Keşifler! 3-6 yaş okul öncesi etkileşimli Türkçe oyunlar.",
+  "lang": "tr",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#e0f7ff",
+  "theme_color": "#38bdf8",
+  "icons": [
+    {
+      "src": "/assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
