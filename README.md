@@ -53,6 +53,13 @@ npm run preview
 - `public/assets/homepage-reference.png` — Ana sayfa tasarım referansı
 - `public/assets/game-reference.png` — Renk Avcıları tasarım referansı
 
+## Netlify ile Yayınlama
+
+Proje Netlify için doğrudan hazır yapılandırılmıştır ([netlify.toml](netlify.toml), [public/_redirects](public/_redirects), [.nvmrc](.nvmrc)):
+
+- **GitHub Bağlantısı ile Otomatik Yayın:** Netlify panelinde **Add new site → Import an existing project → GitHub** seçip `dilekiren80-hue/ogretmen-dilek` deposunu bağlayın. Derleme komutu (`npm run build`), yayın klasörü (`dist`) ve Node sürümü (`22`) otomatik algılanır.
+- **Manuel Sürükle-Bırak (Netlify Drop):** `npm run build` çalıştırdıktan sonra oluşan `dist/` klasörünü [app.netlify.com/drop](https://app.netlify.com/drop) sayfasına sürükleyip bırakabilirsiniz (`dist/_redirects` sayesinde alt sayfalar yenilendiğinde 404 vermez).
+
 ## Belgeler
 
 - [Oyun Kataloğu (60 Etkinlik)](docs/OYUN_KATALOGU.md)
